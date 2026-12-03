@@ -1,0 +1,26 @@
+prd_id,prd_nama,kategori,harga,stok_awal
+MNU001,Mie Ayam,Mie Ayam,15000,300
+MNU002,Mie Ayam Bakso,Mie Ayam,20000,300
+MNU003,Mie Ayam Pangsit,Mie Ayam,20000,300
+MNU004,Mie Ayam Ceker,Mie Ayam,20000,300
+MNU005,Mie Ayam Bakso Urat,Mie Ayam,22000,300
+MNU006,Mie Ayam Jamur,Mie Ayam,20000,300
+MNU007,Mie Yamin,Mie Yamin,17000,300
+MNU008,Mie Yamin Bakso,Mie Yamin,22000,300
+MNU009,Mie Yamin Pangsit,Mie Yamin,22000,300
+MNU010,Bakso Kecil,Bakso,15000,300
+MNU011,Bakso Jumbo,Bakso,20000,300
+MNU012,Bakso Urat,Bakso,18000,300
+MNU013,Bakso Tetelan,Bakso,20000,300
+MNU014,Bakso Mercon,Bakso,22000,300
+MNU015,Bakso Telur,Bakso,20000,300
+MNU016,Es Teh Manis,Minuman,5000,300
+MNU017,Es Teh Tawar,Minuman,3000,300
+MNU018,Es Jeruk,Minuman,7000,300
+MNU019,Air Mineral,Minuman,4000,300
+MNU020,Air Putih Es,Minuman,2000,300
+MNU021,Jus Alpukat,Minuman,15000,300
+MNU022,Jus Jeruk,Minuman,12000,300
+MNU023,Jus Mangga,Minuman,14000,300
+MNU024,Jus Buah Naga,Minuman,14000,300
+MNU025,Es Campur,Minuman,14000,300
